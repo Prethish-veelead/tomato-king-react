@@ -1,0 +1,15 @@
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+python-multipart==0.0.20
+# All your existing deps below — keep the versions from your venv
+pytesseract
+PyMuPDF
+Pillow
+openpyxl
+numpy
+opencv-python
+openai
+python-dotenv
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+python-multipart>=0.0.9
